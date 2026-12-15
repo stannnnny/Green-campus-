@@ -1,0 +1,6 @@
+{
+  "name": "Green Campus Management System (GCMS)",
+  "description": "QR-enabled tree plantation, health monitoring, watering schedule, and environmental protection portal for MGI-COET, Shegaon.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
